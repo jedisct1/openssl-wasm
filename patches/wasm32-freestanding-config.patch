@@ -1,8 +1,8 @@
 diff --git a/Configurations/10-main.conf b/Configurations/10-main.conf
-index 3d044e8045..2a89408abf 100644
+index c940eb4d5a..dc58fba4e0 100644
 --- a/Configurations/10-main.conf
 +++ b/Configurations/10-main.conf
-@@ -1804,6 +1804,23 @@ my %targets = (
+@@ -1814,6 +1814,23 @@ my %targets = (
          multilib         => "64",
      },
  

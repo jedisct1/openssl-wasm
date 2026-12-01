@@ -12,8 +12,7 @@ WIDE_CPU="lime1+simd128+wide_arithmetic"
 
 configure() {
     rm -rf "build/$1"
-    # Configure writes apps/include/configuration.h even with no-apps, without creating the directory.
-    mkdir -p "build/$1/apps/include"
+    mkdir -p "build/$1"
     cd "build/$1" || exit 1
     env \
         CROSS_COMPILE="" \
